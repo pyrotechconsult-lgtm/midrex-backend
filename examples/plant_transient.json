@@ -1,0 +1,147 @@
+{
+  "case": {
+    "design": {
+      "preset": "6.5m",
+      "diameter_m": 6.5,
+      "reduction_height_m": 11.0,
+      "transition_height_m": 2.8,
+      "cooling_height_m": 6.2,
+      "bottom_diameter_m": 3.1,
+      "lining_reduction": [
+        {
+          "material": "alumina_60",
+          "thickness_mm": 230.0
+        },
+        {
+          "material": "ifb_26",
+          "thickness_mm": 150.0
+        },
+        {
+          "material": "calsil",
+          "thickness_mm": 30.0
+        },
+        {
+          "material": "steel",
+          "thickness_mm": 22.0
+        }
+      ],
+      "lining_transition": [
+        {
+          "material": "alumina_85",
+          "thickness_mm": 230.0
+        },
+        {
+          "material": "ifb_26",
+          "thickness_mm": 150.0
+        },
+        {
+          "material": "calsil",
+          "thickness_mm": 30.0
+        },
+        {
+          "material": "steel",
+          "thickness_mm": 22.0
+        }
+      ],
+      "lining_cooling": [
+        {
+          "material": "fireclay",
+          "thickness_mm": 115.0
+        },
+        {
+          "material": "ifb_26",
+          "thickness_mm": 75.0
+        },
+        {
+          "material": "calsil",
+          "thickness_mm": 30.0
+        },
+        {
+          "material": "steel",
+          "thickness_mm": 22.0
+        }
+      ],
+      "wear_mm": 0,
+      "ambient_c": 30,
+      "wind_ms": 2,
+      "emissivity": 0.85,
+      "voidage": 0.44,
+      "bulk_density": 2100
+    },
+    "burden": {
+      "wet_tph": 275,
+      "pellet_fe_pct": 67.4,
+      "lump_pct": 5,
+      "lump_fe_pct": 65,
+      "feo_pct": 0.6,
+      "moisture_pct": 1.0,
+      "coating_kg_t": 2.0,
+      "fines_pct": 1.0,
+      "diameter_mm": 13,
+      "reducibility": 1.0,
+      "temperature_c": 25,
+      "sio2_share": 0.52,
+      "al2o3_share": 0.16,
+      "cao_share": 0.22,
+      "mgo_share": 0.07
+    },
+    "gas": {
+      "flow_knm3h": 284,
+      "temperature_c": 925,
+      "h2_co": 1.55,
+      "ch4_pct": 5.5,
+      "h2o_pct": 4.5,
+      "co2_pct": 2.0,
+      "n2_pct": 1.2,
+      "pressure_bara": 3.2
+    },
+    "lower": {
+      "mode": "CDRI",
+      "cooling_knm3h": 128,
+      "cooling_c": 40,
+      "cooling_leak_pct": 8,
+      "transition_ng_knm3h": 3.5
+    },
+    "loop": {
+      "closed": true,
+      "reformer_c": 960,
+      "approach_k": 15,
+      "preheat_c": 540,
+      "air_preheat_c": 600,
+      "bridgewall_c": 1080,
+      "excess_air_pct": 10,
+      "h2_makeup_knm3h": 0,
+      "compressor_eff": 0.76,
+      "loop_dp_bar": 1.0
+    },
+    "economics": {
+      "currency": "INR",
+      "price_date": "illustrative, not a quotation",
+      "ore_per_t": 11500,
+      "gas_per_gj": 850,
+      "hydrogen_per_kg": 350,
+      "power_per_kwh": 7.5,
+      "water_per_m3": 60,
+      "coating_per_t": 12000,
+      "fixed_per_t": 2200,
+      "co2_per_t": 0,
+      "grid_kgco2_kwh": 0.71
+    }
+  },
+  "events": [
+    {
+      "at_h": 1.0,
+      "tag": "gas.flow_knm3h",
+      "value": 298.0,
+      "ramp_min": 0
+    },
+    {
+      "at_h": 4.0,
+      "tag": "burden.reducibility",
+      "value": 0.85,
+      "ramp_min": 30.0
+    }
+  ],
+  "duration_h": 12,
+  "step_min": 10
+}

@@ -1,0 +1,176 @@
+{
+ "plants": {
+  "A": {
+   "label": "Industry-A, 5.5 m, 119 t/h",
+   "plant": {
+    "dri_tph": 119.2,
+    "met_pct": 93.8,
+    "carbon_pct": 2.0,
+    "top_c": 285.0,
+    "top_knm3h": 193.0,
+    "top_H2": 40.28,
+    "top_CO": 19.58,
+    "top_H2O": 19.03,
+    "top_CO2": 17.09,
+    "top_CH4": 2.95
+   },
+   "model": {
+    "dri_tph": 120.08,
+    "met_pct": 93.363,
+    "carbon_pct": 1.955,
+    "top_c": 367.407,
+    "top_knm3h": 193.018,
+    "top_H2": 38.024,
+    "top_CO": 17.792,
+    "top_H2O": 21.481,
+    "top_CO2": 16.791,
+    "top_CH4": 4.889,
+    "met_ring": 98.631,
+    "met_core": 75.728
+   },
+   "others": {
+    "2D grain model, 2018": {
+     "met_pct": 94.0,
+     "carbon_pct": 2.2,
+     "top_c": 284,
+     "top_CH4": 3.91
+    },
+    "Two-zone flowsheet model, 2018": {
+     "met_pct": 93.9,
+     "carbon_pct": 2.3,
+     "top_c": 312,
+     "top_CH4": 4.19
+    }
+   },
+   "version_1": {
+    "met_pct": 93.3,
+    "carbon_pct": 2.0,
+    "top_c": 403,
+    "top_CH4": 5.3
+   }
+  },
+  "B": {
+   "label": "Industry-B, 4.26 m, 26 t/h",
+   "plant": {
+    "dri_tph": 26.4,
+    "met_pct": 93.0,
+    "carbon_pct": 2.0,
+    "top_H2": 37.0,
+    "top_CO": 18.9,
+    "top_H2O": 21.2,
+    "top_CO2": 14.3
+   },
+   "model": {
+    "dri_tph": 27.357,
+    "met_pct": 93.473,
+    "carbon_pct": 0.867,
+    "top_H2": 40.696,
+    "top_CO": 20.515,
+    "top_H2O": 18.746,
+    "top_CO2": 14.251,
+    "met_ring": 94.117,
+    "met_core": 91.317,
+    "top_c": 472.689,
+    "top_CH4": 2.856
+   },
+   "others": {
+    "2D grain model, 2018": {
+     "met_pct": 95.3,
+     "carbon_pct": 0.91,
+     "top_c": 285
+    },
+    "Two-zone flowsheet model, 2018": {
+     "met_pct": 93.0,
+     "carbon_pct": 1.8,
+     "top_c": 417
+    },
+    "1D three-zone model, 2015": {
+     "met_pct": 90.0,
+     "carbon_pct": 1.42,
+     "top_c": 474
+    }
+   },
+   "version_1": {
+    "met_pct": 99.1,
+    "carbon_pct": 1.8,
+    "top_c": 484
+   }
+  },
+  "C": {
+   "label": "Industry-C, 4.88 m, 100 t/h",
+   "plant": {
+    "dri_tph": 100.0,
+    "met_pct": 93.7,
+    "dry_H2": 49.0,
+    "dry_CO": 23.6,
+    "dry_CO2": 21.3
+   },
+   "model": {
+    "dri_tph": 100.005,
+    "met_pct": 95.584,
+    "dry_H2": 47.689,
+    "dry_CO": 24.324,
+    "dry_CO2": 24.19,
+    "met_ring": 99.168,
+    "met_core": 83.584,
+    "top_c": 361.033,
+    "top_CH4": 1.772
+   },
+   "others": {},
+   "version_1": null
+  }
+ },
+ "load_curve": {
+  "tph": [
+   50.0,
+   70.0,
+   80.0,
+   90.0,
+   100.0,
+   110.00000000000001
+  ],
+  "two_zone": [
+   99.69,
+   99.42,
+   99.23,
+   98.01,
+   95.58,
+   93.15
+  ],
+  "one_column_published": [
+   100,
+   100,
+   99.2,
+   97.5,
+   93.8,
+   91.5
+  ],
+  "source": "Chem. Eng. J. 104 (2004) 35, one-column model with plant-specific constants"
+ },
+ "top_gas_sensitivity": {
+  "base_c": 367.4,
+  "moisture_1_to_3_pct_k": -33.6,
+  "charge_at_minus_10_c_k": -12.8
+ },
+ "blind": {
+  "note": "Metallization error on a plant left out of the fit, percentage points",
+  "rows": [
+   [
+    "Industry-B, fitted on A",
+    2.63
+   ],
+   [
+    "Industry-C, fitted on A",
+    2.29
+   ],
+   [
+    "Industry-B, fitted on A and C",
+    3.34
+   ],
+   [
+    "Industry-C, fitted on A and B",
+    2.17
+   ]
+  ]
+ }
+}

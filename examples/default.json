@@ -1,0 +1,33 @@
+{
+  "feed": {
+    "wet_tph": 238,
+    "pellet_fe_pct": 67.4,
+    "lump_pct": 5,
+    "lump_fe_pct": 65,
+    "feo_pct": 0.6,
+    "moisture_pct": 0.7,
+    "coating_kg_t": 0,
+    "diameter_mm": 12,
+    "reducibility": 1
+  },
+  "gas": {
+    "flow_knm3h": 330,
+    "temperature_c": 930,
+    "h2_co": 1.55,
+    "ch4_pct": 3.6,
+    "h2o_pct": 2,
+    "co2_pct": 3,
+    "n2_pct": 2,
+    "pressure_bara": 2.5
+  },
+  "target": {
+    "met_pct": 95,
+    "carbon_pct": 2.1,
+    "economy": 0.4
+  },
+  "hdri_c": 650,
+  "heat_loss_pct": 4,
+  "use_ml": true,
+  "data_quality": "good",
+  "state": null
+}
